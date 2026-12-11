@@ -1,6 +1,8 @@
 ## Hi there 👋
 
 I am bored came about to be when a few of my college friends wanted to collaborate on group research. i had started I am bored but we never went through with that goal and it sat on my github for around 3 years but now I have taken full initiative in creating this as my own personal open source project where learners alike myself can come  and find open source work to contribute to.
+
+https://iambored247.github.io/iambored/
 <!--
 
 **Here are some ideas to get you started:**
